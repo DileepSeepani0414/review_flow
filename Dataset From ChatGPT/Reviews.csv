@@ -1,0 +1,201 @@
+user_name,product_name,rating,comment,date,city,postal_code,unique_hash
+Benjamin Clark,OnePlus 11,4.79,"Excellent for gaming, nice display.",2025-07-08,Charlotte,92101,73cb218e6c4d47c3b061248b91ff6ba3
+Matthew Young,OnePlus 11,3.69,"Good battery life, fast charging.",2025-07-01,Los Angeles,75201,3b371159793c5629d697383d34f95895
+Amelia King,Google Pixel 7,4.53,User-friendly and stylish.,2025-07-22,Fort Worth,75201,c137c42e2f23fd41f4aff83162b3cfa2
+Isabella Lewis,Samsung Galaxy S23,4.29,Affordable and powerful.,2025-01-21,New York,78201,7c0412c95f8eaf339f3548d4f0e778b7
+Emily Johnson,Samsung Galaxy S23,4.35,"Smooth performance, worth the price.",2025-05-29,San Jose,10001,85b96e77f08bb29c248a1b4857a42303
+Emily Johnson,Xiaomi 13 Pro,3.71,Absolutely love the design and speed!,2025-03-31,New York,95101,eedc5096ee769855a6a565726082cfbd
+William Davis,Xiaomi 13 Pro,4.83,"Excellent for gaming, nice display.",2025-06-14,Charlotte,77001,e9c430387aa61cd6afbd79305e523779
+David Martinez,Samsung Galaxy S23,4.59,Android at its finest.,2025-01-20,Fort Worth,78201,efff8655e15bbbf8086acaaa5dbc11a2
+John Doe,Google Pixel 7,4.32,Android at its finest.,2025-07-08,Fort Worth,78201,c39ddd84e8052f60de612b48bd3078cf
+Michael Lee,Google Pixel 7,4.57,Flagship killer as always.,2025-03-20,San Jose,78201,301650fdd8f6f280f3be050a101862bd
+Emma Allen,iPhone 14,4.34,Absolutely love the design and speed!,2025-01-23,Fort Worth,95101,4bc4eafaf14d4cc99755097144c7fdfe
+James Miller,OnePlus 11,3.99,"Excellent for gaming, nice display.",2025-07-05,Fort Worth,77001,2a137e38a96720b7f5277ece18d92f2d
+Matthew Young,iPhone 14,4.78,The best I have ever used.,2025-09-14,New York,32099,611374c0876ebea3b97c3980abb9bf04
+Ethan Scott,Xiaomi 13 Pro,4.12,"Great phone, excellent camera quality.",2025-08-31,New York,92101,f183f4563a596485bbf6dcdfa0043a74
+Robert Brown,Xiaomi 13 Pro,3.91,"Smooth performance, worth the price.",2025-03-25,Chicago,78201,d7a365e9fd6fcc34287b37a1dd89b465
+Mia Hernandez,Samsung Galaxy S23,4.43,The best I have ever used.,2025-01-04,Columbus,32099,c7709959581dbc632787fc0f222806b7
+Jane Smith,iPhone 14,5,The best I have ever used.,2025-05-07,San Jose,43004,11cbb58388fbc2dc83d5d89b5fd4e30c
+Emma Allen,OnePlus 11,4.24,Affordable and powerful.,2025-05-27,San Antonio,60601,c5985ede2d7dbf96b2477bccba71877c
+Matthew Young,Google Pixel 7,3.9,"Good battery life, fast charging.",2025-04-08,Houston,95101,cb1da522cda82cf8982c3418930d1a49
+Benjamin Clark,Xiaomi 13 Pro,3.55,Gets warm after long use.,2025-01-28,Philadelphia,77001,183dc92f11abe8d94eabbd505ece3608
+Lucas Walker,OnePlus 11,4.55,Flagship killer as always.,2025-04-21,Jacksonville,10001,4793a6cbbe4de849751ff7dd902699d1
+Ava Rodriguez,Samsung Galaxy S23,3.86,"Good battery life, fast charging.",2025-07-29,Philadelphia,73301,cff22ba853ce8a167f5165b73acaa9a7
+Jane Smith,OnePlus 11,4.02,Android at its finest.,2025-01-14,Chicago,76101,b89be116cb0db0ac649542ef62f72922
+Amelia King,OnePlus 11,4.15,Android at its finest.,2025-01-12,San Antonio,60601,c63263eaeb719c5a288ba2b325f0f0df
+Emma Allen,iPhone 14,4.54,"Good overall, but battery could be better.",2025-07-17,San Antonio,60601,acaa93801b9d90d39a352cd426c442b7
+James Miller,Google Pixel 7,4.57,User-friendly and stylish.,2025-08-12,San Antonio,28201,0414145ecc30fd75f796819be3692bc7
+Ava Rodriguez,Google Pixel 7,3.63,"Great phone, excellent camera quality.",2025-09-01,Houston,92101,85456ade2a36b36ea1d5423a2e08fef6
+Mia Hernandez,iPhone 14,3.85,Battery drains a bit fast.,2025-04-22,Dallas,60601,bd06883131aaccc1c22b3b0d2a0fe42d
+Daniel Hall,Samsung Galaxy S23,3.71,Love the display and performance.,2025-02-26,Charlotte,10001,41ea6e15771900e2b0f50967fc6c9da9
+Amelia King,Xiaomi 13 Pro,4.61,Camera quality is unbeatable.,2025-01-10,San Antonio,90001,dc29c1f4c10098e28bcfc211b1af85b5
+David Martinez,iPhone 14,4.14,Absolutely love the design and speed!,2025-02-03,Fort Worth,75201,b8ac943bb734154afddb793f925ad730
+Isabella Lewis,Xiaomi 13 Pro,3.99,Gets warm after long use.,2025-08-26,Phoenix,19019,e53f818171a7c5e0e8ba7714cd540d0c
+Olivia Garcia,OnePlus 11,4.8,"Great phone, excellent camera quality.",2025-07-25,Charlotte,43004,151a1c6c54f2d22a7b55d935e6909854
+John Doe,Google Pixel 7,4.08,"Excellent for gaming, nice display.",2025-03-21,Los Angeles,28201,e3165404c12166779614f618860d6968
+Sophia Wilson,Xiaomi 13 Pro,3.8,Love the display and performance.,2025-04-26,Chicago,76101,84f904e26b34e35611bcddbe6de7064b
+Daniel Hall,Xiaomi 13 Pro,4.75,"Good overall, but battery could be better.",2025-02-21,Austin,77001,02329e7ba04be5e616283cc961617470
+Olivia Garcia,OnePlus 11,3.72,Android at its finest.,2025-03-03,Dallas,60601,6e882c41d18bc528716d59b69c76f02b
+Isabella Lewis,Xiaomi 13 Pro,4.06,"Smooth performance, worth the price.",2025-09-07,San Antonio,77001,867062a8f42b5b1d46a4b54988ee905f
+Michael Lee,Google Pixel 7,3.55,Gets warm after long use.,2025-05-03,Jacksonville,73301,80a9b172d71649d790cb329bfe7397e2
+Olivia Garcia,Samsung Galaxy S23,3.54,Battery drains a bit fast.,2025-05-02,Columbus,95101,2c52563e624de281ec7fc3aa7d0a7585
+Olivia Garcia,Xiaomi 13 Pro,4.87,Battery drains a bit fast.,2025-03-21,Chicago,32099,1ff10597a6fb0ffe5aa0803aeba02421
+William Davis,Samsung Galaxy S23,4.01,Affordable and powerful.,2025-02-21,Chicago,76101,c3034379a2838f1040e0f72775acd1c1
+Mia Hernandez,OnePlus 11,4.12,Gets warm after long use.,2025-02-11,Phoenix,90001,97d4793efadc2bed83befb792d6b4f51
+Mia Hernandez,iPhone 14,4.28,"Good overall, but battery could be better.",2025-07-01,Chicago,85001,ad8bee0cdf2d9342801deab6a542b5c6
+Sophia Wilson,Xiaomi 13 Pro,3.68,Gets warm after long use.,2025-03-23,Dallas,43004,915214b8a0836ebe2641339c2cd16043
+Emily Johnson,OnePlus 11,4.37,Gets warm after long use.,2025-02-14,Philadelphia,95101,109c125530770b88b95ab0d2ef2615e2
+David Martinez,Xiaomi 13 Pro,4.98,Gets warm after long use.,2025-03-25,San Antonio,95101,fc3e299f9951d3f47b14f4ded1d06437
+Emma Allen,OnePlus 11,3.75,"Excellent for gaming, nice display.",2025-02-05,Los Angeles,90001,b7e2a5b036e576cb383f2ae2c980668d
+Jane Smith,Google Pixel 7,3.58,Absolutely love the design and speed!,2025-02-15,Fort Worth,60601,723724d4f6eb2b86b2eee9cfeb293716
+William Davis,Xiaomi 13 Pro,4.27,"Smooth performance, worth the price.",2025-07-26,Los Angeles,78201,5dbde0af0b357a92a3ada8351587ded3
+Olivia Garcia,OnePlus 11,4.3,Flagship killer as always.,2025-02-20,San Diego,10001,3eeaf8350a6801339664624ce50d8411
+Robert Brown,Xiaomi 13 Pro,4.36,Battery drains a bit fast.,2025-01-20,Jacksonville,95101,759c81b898999506499d882c32cd5c8f
+Emily Johnson,Xiaomi 13 Pro,4.86,"Great phone, excellent camera quality.",2025-01-19,Jacksonville,77001,fb5726ba341e767f545ee9a7c30873bd
+Lucas Walker,OnePlus 11,3.64,"Smooth performance, worth the price.",2025-01-05,San Jose,10001,54073350e1d0935568f615a5d48db75f
+Benjamin Clark,OnePlus 11,4.27,"Great phone, excellent camera quality.",2025-03-03,Phoenix,76101,4f35828898ffc757a788e52430c907d1
+James Miller,Samsung Galaxy S23,4.16,"Good battery life, fast charging.",2025-04-06,Phoenix,43004,c5d042febaaab0b34ad80b213b21ab1d
+William Davis,iPhone 14,4.88,Camera quality is unbeatable.,2025-02-17,Philadelphia,60601,7c6e4c7e15ecc46268edabad975affab
+Mia Hernandez,Google Pixel 7,3.56,Affordable and powerful.,2025-05-21,Los Angeles,76101,ccaa6b6761a42b39f90f773843d8a24f
+Michael Lee,iPhone 14,3.97,"Good overall, but battery could be better.",2025-04-12,Houston,19019,d89327160cf2a14cf5f5749762ecfaa2
+Emma Allen,Google Pixel 7,3.84,Android at its finest.,2025-03-09,Jacksonville,76101,6aa1bf79edd113f47c94324e745fc43a
+Ethan Scott,OnePlus 11,4.31,Absolutely love the design and speed!,2025-01-01,Austin,19019,5a63bc70f601e5d075af5ccfa3f2ea12
+Isabella Lewis,Samsung Galaxy S23,4.86,Android at its finest.,2025-03-12,Dallas,43004,a226b0c66af3ab548caf316c5c9dd17d
+Mia Hernandez,Xiaomi 13 Pro,4.76,Love the display and performance.,2025-04-25,Phoenix,92101,9a91b4eca98621e9d8c7a4d92869d61e
+Benjamin Clark,OnePlus 11,3.94,The best I have ever used.,2025-08-05,Philadelphia,90001,b8ad2aefc36c7fdb13e3174cd12e1ac5
+David Martinez,OnePlus 11,4.82,"Great phone, excellent camera quality.",2025-07-26,Charlotte,32099,28c6387d81e34b3369847793e863830c
+James Miller,Google Pixel 7,3.88,Battery drains a bit fast.,2025-01-19,Chicago,32099,1cc7fe2df53a4beb0f9622aebe5044ec
+Olivia Garcia,OnePlus 11,3.85,"Good overall, but battery could be better.",2025-07-21,Charlotte,43004,ba90d08dba2cfa34b5ec9f467fc8fa22
+Emma Allen,Google Pixel 7,4.79,"Good battery life, fast charging.",2025-01-27,Philadelphia,73301,497f78993e574a4d63771dd4352be8d2
+William Davis,OnePlus 11,4.95,"Good overall, but battery could be better.",2025-05-02,Los Angeles,78201,58ec7ca6a8082b2dda8c6ac9271acd0c
+Ethan Scott,Google Pixel 7,3.82,Camera quality is unbeatable.,2025-07-11,Fort Worth,77001,fef57e733ae202327aefb0eaa8b9e745
+Robert Brown,OnePlus 11,4.34,Affordable and powerful.,2025-04-23,New York,43004,dd16fa621dcb1b0c6646e8e3da89c87c
+Emily Johnson,iPhone 14,4.44,"Good overall, but battery could be better.",2025-07-20,San Jose,73301,c48cc509b9e5bd9eb597173e3340d6d4
+Sophia Wilson,Google Pixel 7,3.59,Love the display and performance.,2025-08-05,Chicago,76101,a6079851d3d05ea9a4d10858affc1e1b
+Ethan Scott,Google Pixel 7,4.51,Affordable and powerful.,2025-06-24,Charlotte,28201,a601312b64bb5963fce6a4ca5173ae67
+Emily Johnson,Xiaomi 13 Pro,4.27,Camera quality is unbeatable.,2025-09-04,Charlotte,76101,ab411b80da4739dba0155a8d9bf1a19f
+James Miller,Google Pixel 7,3.75,"Smooth performance, worth the price.",2025-03-31,Fort Worth,73301,6c17ae74c1df5ef64006ac08c79f6058
+Daniel Hall,Samsung Galaxy S23,4.35,"Excellent for gaming, nice display.",2025-04-28,Chicago,75201,71f2fe4cdb44e959cccba5bf2dbafc71
+John Doe,Samsung Galaxy S23,4.59,"Great phone, excellent camera quality.",2025-07-29,Los Angeles,10001,36273001c8b7cfddc35d44931c28372b
+Isabella Lewis,iPhone 14,3.92,User-friendly and stylish.,2025-03-12,Chicago,10001,d8198afe69510c62d487f4035319e232
+William Davis,Samsung Galaxy S23,4.49,"Good battery life, fast charging.",2025-02-25,Los Angeles,85001,8172106795e5a2e6db3437f6206f4eab
+Isabella Lewis,OnePlus 11,3.98,Flagship killer as always.,2025-05-25,Chicago,43004,80f512329c5d1fd65a6ab7d11d807eda
+David Martinez,Samsung Galaxy S23,3.76,User-friendly and stylish.,2025-07-01,Columbus,32099,12e4b180264dc757cdcb9f712f3857ce
+Daniel Hall,Xiaomi 13 Pro,4.01,"Excellent for gaming, nice display.",2025-05-30,Chicago,92101,24972a3231e1acc2fa1825c5efe77764
+David Martinez,iPhone 14,3.75,Android at its finest.,2025-02-05,Philadelphia,43004,70b9e07e43ca004f1f83bcd3a4205f5e
+Daniel Hall,Xiaomi 13 Pro,4.35,"Excellent for gaming, nice display.",2025-07-16,Austin,95101,3a8f30ee29a930368d722e679c5487d5
+Olivia Garcia,Google Pixel 7,4.71,Android at its finest.,2025-04-16,San Antonio,60601,dc4365aee89c2291dc03a5a40e5048a2
+Isabella Lewis,Google Pixel 7,3.99,Flagship killer as always.,2025-04-16,Chicago,90001,c2ae467a597b3cc2ca792f134fdde74c
+Matthew Young,Xiaomi 13 Pro,4.99,"Good battery life, fast charging.",2025-03-19,San Jose,60601,6e01fe6626ca3fd70070620ea07cb582
+Robert Brown,Xiaomi 13 Pro,4.93,Love the display and performance.,2025-08-21,Charlotte,95101,efa403d5620afc036a401971ae0af861
+Amelia King,iPhone 14,3.68,The best I have ever used.,2025-07-18,San Diego,60601,3f363d21c15dec1fee9be250b2eff7cb
+Jane Smith,Samsung Galaxy S23,3.98,Flagship killer as always.,2025-09-11,Chicago,32099,86d02c6c55d5ecd6da5383180d0bd253
+Daniel Hall,Samsung Galaxy S23,4.24,Flagship killer as always.,2025-04-27,Fort Worth,85001,fdce66ff0280c84d55aa3122e0352332
+Jane Smith,Samsung Galaxy S23,4.19,"Smooth performance, worth the price.",2025-07-31,Los Angeles,85001,32f8dc89d88e6f630fb240ce5680fd80
+William Davis,Samsung Galaxy S23,4.52,"Good overall, but battery could be better.",2025-05-29,San Jose,76101,a633c46687cecb91533a27cca193266c
+Daniel Hall,Xiaomi 13 Pro,3.96,"Good overall, but battery could be better.",2025-02-15,Chicago,60601,f49f5b255aa8f98938fdbd2a58850db1
+Jane Smith,OnePlus 11,4.07,"Good battery life, fast charging.",2025-05-04,San Diego,10001,54d67750673656f99b402b20993373f1
+James Miller,Samsung Galaxy S23,4.24,The best I have ever used.,2025-02-12,Philadelphia,10001,b07d403e243bb3ff0b7986640b07774d
+Sophia Wilson,Samsung Galaxy S23,4.27,Absolutely love the design and speed!,2025-05-19,Houston,77001,b0266fec0328c9a86026828e81046fee
+Emily Johnson,Google Pixel 7,3.6,Gets warm after long use.,2025-03-01,Dallas,28201,69586351ce98a666731030235f8d2fe9
+William Davis,Xiaomi 13 Pro,4.03,Battery drains a bit fast.,2025-01-12,Chicago,78201,c2c5f481a8d1183448007dafd31d9d20
+Amelia King,OnePlus 11,4.42,"Good overall, but battery could be better.",2025-03-10,Philadelphia,78201,f6d4c5301598f8b683544badb1a486a2
+Matthew Young,OnePlus 11,3.84,Gets warm after long use.,2025-05-04,Columbus,77001,9f3f17315b7113a7299c7992c0e92b99
+Sophia Wilson,Xiaomi 13 Pro,4.07,Battery drains a bit fast.,2025-03-06,Philadelphia,78201,5a4d060ef8078e2ccd5e7850804c872b
+William Davis,OnePlus 11,4.06,"Great phone, excellent camera quality.",2025-07-07,Austin,77001,b4d1b69b062c7661f03aaf42733ab98f
+Ava Rodriguez,Samsung Galaxy S23,4.13,The best I have ever used.,2025-09-11,Philadelphia,28201,75a49eb40db58226e8032804ea534dac
+Benjamin Clark,Xiaomi 13 Pro,3.9,Affordable and powerful.,2025-06-01,Chicago,19019,fab2ddef988dbd686557a6730a8b62c5
+Amelia King,Xiaomi 13 Pro,4.29,Gets warm after long use.,2025-09-12,Columbus,73301,d4789d3dba40e1a1264cda2fcbd82082
+David Martinez,iPhone 14,3.94,Love the display and performance.,2025-05-11,Columbus,43004,732a98df6d01c1391b675c41293e2516
+David Martinez,Samsung Galaxy S23,4.65,Battery drains a bit fast.,2025-05-26,Fort Worth,77001,bd0748e973c5dc1c3c7fde7065e47b85
+Ava Rodriguez,Google Pixel 7,3.62,Affordable and powerful.,2025-08-18,Los Angeles,85001,375f4937999c22f2e0014af878c8f407
+James Miller,Samsung Galaxy S23,4.1,Android at its finest.,2025-05-06,Dallas,32099,8f1ab2889403b9696607a99694b60687
+Benjamin Clark,OnePlus 11,4.54,The best I have ever used.,2025-05-23,New York,76101,73abd61b6e0f8d4473880df1ab3b852b
+Amelia King,Samsung Galaxy S23,3.7,User-friendly and stylish.,2025-05-13,Los Angeles,28201,94370f645f5b65710c65148a5f6078ac
+Jane Smith,OnePlus 11,4.15,"Excellent for gaming, nice display.",2025-06-22,Dallas,90001,5f08e2a50acd0045387c4661b0c718cf
+William Davis,iPhone 14,3.68,"Smooth performance, worth the price.",2025-03-08,San Jose,75201,0ad6c9b8ba24a27f8fb910449140c548
+Emily Johnson,OnePlus 11,3.51,Flagship killer as always.,2025-03-23,New York,76101,01b7f3dc80381cea28de75853c88d02e
+Sophia Wilson,Xiaomi 13 Pro,4.23,Android at its finest.,2025-09-17,Columbus,43004,7d730cd670ff8a5e6785f7207c516c84
+Jane Smith,OnePlus 11,3.64,Gets warm after long use.,2025-06-08,Los Angeles,77001,02b0f0d2787df45e35c7eee4d73d1cbd
+Sophia Wilson,OnePlus 11,4.52,"Good battery life, fast charging.",2025-01-02,Los Angeles,90001,2dd70fee66030241d983a53b0fb2e3ed
+Isabella Lewis,Google Pixel 7,4.14,The best I have ever used.,2025-04-23,Phoenix,28201,b26ba68c3758de04cdc58996aea3af4a
+Amelia King,iPhone 14,4.15,Affordable and powerful.,2025-07-22,Dallas,77001,86b5c78e0f67b01b6af3c35b79a9bff2
+Olivia Garcia,Samsung Galaxy S23,3.94,"Good overall, but battery could be better.",2025-05-25,Fort Worth,77001,0e88aaa2dfae0206b2ab8afeb6872d0d
+Olivia Garcia,Xiaomi 13 Pro,4.01,Flagship killer as always.,2025-05-01,Los Angeles,95101,46d03b15c04eed205afeb15b45910273
+Emily Johnson,Google Pixel 7,4.99,Android at its finest.,2025-02-01,Los Angeles,19019,f09ee3af67f391f3be4c9f0aba5ea1d3
+Daniel Hall,iPhone 14,3.82,"Great phone, excellent camera quality.",2025-05-13,Los Angeles,76101,29239b9a811a0b444432e0683c939c5b
+David Martinez,Google Pixel 7,3.96,Battery drains a bit fast.,2025-01-17,Charlotte,10001,cafc3aed9105b221d7941a912bc35e27
+Benjamin Clark,OnePlus 11,4.16,"Excellent for gaming, nice display.",2025-06-02,San Diego,92101,5994414e762be3482d3bde66ff114fac
+Lucas Walker,Google Pixel 7,3.55,"Excellent for gaming, nice display.",2025-05-03,Dallas,90001,23eff5d11525353916ff5aec26fa592a
+David Martinez,Google Pixel 7,3.96,Absolutely love the design and speed!,2025-05-08,Phoenix,19019,ba7d49b4de956de0f88890ec13142352
+Ethan Scott,Google Pixel 7,3.64,"Good battery life, fast charging.",2025-07-30,San Diego,19019,49e8a373de15dfaf0f1a45369ea518b0
+Mia Hernandez,Samsung Galaxy S23,4.56,"Good overall, but battery could be better.",2025-07-25,Chicago,60601,eadb9683a177129e79ef0c9d74201b15
+Emma Allen,Samsung Galaxy S23,3.9,Gets warm after long use.,2025-09-06,San Jose,75201,dd3834edf683d885d645bf7d80eb2575
+Michael Lee,Xiaomi 13 Pro,4.92,Flagship killer as always.,2025-06-18,Chicago,85001,3cb8ac6000f713f068e19ad14cd71bcb
+Emma Allen,Google Pixel 7,4.73,Absolutely love the design and speed!,2025-01-14,Los Angeles,76101,25dff05a7d6bf6a36f31bbc1b0517ddd
+Mia Hernandez,Xiaomi 13 Pro,3.51,Affordable and powerful.,2025-04-06,Charlotte,60601,6038d645ba7be3bdec7b97e44ff2e185
+Ava Rodriguez,Samsung Galaxy S23,4.5,"Good overall, but battery could be better.",2025-04-20,San Jose,60601,d18b16178c130695c3d0f93d9871ab97
+David Martinez,OnePlus 11,4.18,Absolutely love the design and speed!,2025-06-25,Houston,77001,c41bbb32e106da3ac8145eeee01565b7
+Emily Johnson,OnePlus 11,3.79,Flagship killer as always.,2025-04-21,San Antonio,77001,ab2685e870106ff30b37bc47b9b7574f
+Benjamin Clark,Google Pixel 7,4.44,Affordable and powerful.,2025-09-17,Jacksonville,95101,ba51bdb759dfca3950156d040e1fce02
+Jane Smith,Google Pixel 7,3.86,Absolutely love the design and speed!,2025-07-18,Fort Worth,28201,8db536877199c386e25ef41b5cd1260a
+Benjamin Clark,Samsung Galaxy S23,4.18,Absolutely love the design and speed!,2025-03-29,Charlotte,60601,c17d2727294ecd2f63d0c37ed07148dd
+Matthew Young,OnePlus 11,4.67,The best I have ever used.,2025-07-29,Philadelphia,43004,123a62e3cc78c34f8852c006006dac01
+Ava Rodriguez,Xiaomi 13 Pro,3.71,Android at its finest.,2025-01-11,San Antonio,10001,ebd8ef0bb1ae51004d768bd4825eec90
+Amelia King,Xiaomi 13 Pro,4.32,"Excellent for gaming, nice display.",2025-03-30,New York,75201,53494c2b737027d552970ca42d0462cc
+Ava Rodriguez,Samsung Galaxy S23,4.08,"Smooth performance, worth the price.",2025-06-06,Austin,92101,ba7f6d0d9ac48f598c273425731496f1
+Ethan Scott,OnePlus 11,3.51,"Good battery life, fast charging.",2025-06-11,Jacksonville,19019,77cdd713bbd957fd44b43e4755328e66
+Sophia Wilson,Google Pixel 7,3.94,Battery drains a bit fast.,2025-05-01,Phoenix,85001,96266be6790b7c83b69945d7b7230d93
+Olivia Garcia,Xiaomi 13 Pro,4.39,"Excellent for gaming, nice display.",2025-04-24,Chicago,43004,e24825a64370af49b813409afdbf6467
+Benjamin Clark,iPhone 14,4.15,Affordable and powerful.,2025-08-15,Austin,28201,36c0baa0fdac1e797bd40900dfef051a
+William Davis,iPhone 14,4.75,"Good overall, but battery could be better.",2025-09-08,Charlotte,19019,060898015edc4ced43806b750a49477c
+Amelia King,Google Pixel 7,4.2,The best I have ever used.,2025-04-14,New York,90001,aae8a76318d5ab5f1c70aca15866b57f
+Emily Johnson,Samsung Galaxy S23,3.83,Love the display and performance.,2025-09-09,Houston,95101,bc0973099581b360e2d9e5dacd223803
+Ethan Scott,OnePlus 11,3.79,Gets warm after long use.,2025-04-17,Houston,28201,ffcf8bc4a3d9bb3f3f4eb680d08db88f
+Olivia Garcia,iPhone 14,3.62,Gets warm after long use.,2025-03-26,Jacksonville,92101,12650ac31bfda86ae1391e0c191a97e9
+Ava Rodriguez,iPhone 14,4.73,Camera quality is unbeatable.,2025-08-29,Houston,78201,e618598ec26be33b47c765ed6b74bf87
+Emma Allen,iPhone 14,4.04,Camera quality is unbeatable.,2025-03-06,New York,32099,8e0bdbda161b6290e9d8329658f0e9f9
+Lucas Walker,OnePlus 11,4.38,"Excellent for gaming, nice display.",2025-06-26,Charlotte,75201,9c2526a9eafcb5d1c5891d2a4bf293ab
+Lucas Walker,Xiaomi 13 Pro,4.91,Gets warm after long use.,2025-01-28,Phoenix,28201,b2845c54befc23f00c9e9f8d1dbb256b
+William Davis,Samsung Galaxy S23,4.63,Affordable and powerful.,2025-03-21,San Diego,77001,7f00e0a77636f1a097838b1d4658a9d1
+James Miller,iPhone 14,4.25,"Smooth performance, worth the price.",2025-07-28,Columbus,90001,8bbe9fbdeb3a6777504c0a9261ad10f2
+Daniel Hall,Xiaomi 13 Pro,3.65,"Smooth performance, worth the price.",2025-02-07,New York,92101,6204b1346be66994e431f94e0ff82f41
+Benjamin Clark,OnePlus 11,4.25,Battery drains a bit fast.,2025-02-07,Fort Worth,92101,87cd54b44ac62fb8ae90f1b652cc11ae
+Lucas Walker,Xiaomi 13 Pro,4.92,"Smooth performance, worth the price.",2025-07-18,Philadelphia,60601,3150595b146cd32dac95c9eda6ab12e9
+Isabella Lewis,Google Pixel 7,4.16,Android at its finest.,2025-08-25,Philadelphia,76101,829a96ad5df5da0553749c9d04091d12
+Ethan Scott,Samsung Galaxy S23,3.81,Love the display and performance.,2025-07-22,San Jose,95101,b62bbdb089c16186f80df1ea79539cf2
+Jane Smith,Xiaomi 13 Pro,4.64,Android at its finest.,2025-07-07,Austin,77001,e15baf61ceafc9c38bd91659beb5047d
+Benjamin Clark,Xiaomi 13 Pro,4.21,Affordable and powerful.,2025-08-22,Columbus,60601,c11434e7fa41c8918ff0e335419a86c5
+William Davis,Samsung Galaxy S23,4.81,"Good battery life, fast charging.",2025-07-21,Fort Worth,75201,4adee6d5ca60bdcd8b7a4cbf0f244d73
+Isabella Lewis,iPhone 14,4,"Smooth performance, worth the price.",2025-02-26,Charlotte,73301,12c6647c78af3105286d79946fb26cf1
+Isabella Lewis,OnePlus 11,4.38,Battery drains a bit fast.,2025-08-15,San Antonio,76101,195fda6fde4ee670170aa452e5b0da58
+Amelia King,Samsung Galaxy S23,4.31,Affordable and powerful.,2025-07-29,Los Angeles,92101,7d662e7f368f221fb2c4c90f8efce662
+Sophia Wilson,Google Pixel 7,4.64,Android at its finest.,2025-09-14,San Jose,28201,492c56c8c4c4bd0f25ea1a241eb02f71
+Michael Lee,Samsung Galaxy S23,4.36,"Good battery life, fast charging.",2025-01-18,San Antonio,78201,908841ce789e4511027f79ba9282d309
+James Miller,OnePlus 11,4.02,Absolutely love the design and speed!,2025-09-08,Columbus,60601,44139d75427f0f4c59cfad581adea853
+Emily Johnson,iPhone 14,4.44,Android at its finest.,2025-02-18,Fort Worth,77001,124fc4f3dd636dee28d7a660086db77b
+Jane Smith,Samsung Galaxy S23,4.05,"Excellent for gaming, nice display.",2025-08-25,Jacksonville,85001,303cd2f738b3c1e94c034f8afe88c0f4
+John Doe,Samsung Galaxy S23,4.93,User-friendly and stylish.,2025-06-05,Fort Worth,28201,a0aa4598076e18e8c62a11d134b48891
+Ethan Scott,Xiaomi 13 Pro,4.25,"Good battery life, fast charging.",2025-02-11,San Antonio,73301,6f874ddd7a4fab950a25a6a244dfaec9
+Daniel Hall,OnePlus 11,4.7,Camera quality is unbeatable.,2025-03-08,New York,10001,ef0f859bf5225aec9950fa29930848f3
+Matthew Young,Xiaomi 13 Pro,4.84,"Good battery life, fast charging.",2025-06-18,Phoenix,77001,b4cbc7f251f15266533823537ea182e8
+Matthew Young,Xiaomi 13 Pro,3.77,Camera quality is unbeatable.,2025-06-22,Fort Worth,60601,50aed46472e5ae4291ea48cf78b12a94
+Ethan Scott,OnePlus 11,3.85,Love the display and performance.,2025-03-13,Austin,75201,f3c97ffb85f867b907d0f85b1f8e61a2
+Amelia King,Xiaomi 13 Pro,4.75,The best I have ever used.,2025-02-22,Dallas,73301,48c9de41eae3943c0f31496643a427ba
+David Martinez,iPhone 14,4.33,Gets warm after long use.,2025-09-09,Austin,77001,9d03144011fd91aec171a699e686b461
+Lucas Walker,Samsung Galaxy S23,4.31,Battery drains a bit fast.,2025-02-21,Phoenix,60601,fed61db93388aaddb20299f0af64ed15
+William Davis,iPhone 14,4.1,"Smooth performance, worth the price.",2025-08-26,Austin,43004,8f09c9a1183e461bd2260e32f347a8a3
+William Davis,Google Pixel 7,3.53,Absolutely love the design and speed!,2025-07-07,San Diego,95101,c356289d5117b619dc1862938934422d
+Emma Allen,Samsung Galaxy S23,3.74,Battery drains a bit fast.,2025-05-10,Dallas,95101,5b3a83e613a8c5bc96eabf7c75c50cc4
+Ethan Scott,iPhone 14,4.99,"Smooth performance, worth the price.",2025-03-06,Phoenix,32099,104b7df61285296e59b98c28497e1882
+Lucas Walker,Samsung Galaxy S23,3.61,"Smooth performance, worth the price.",2025-02-22,Charlotte,28201,d6db3689012ef816067e48c9a2d61173
+John Doe,iPhone 14,4.24,Absolutely love the design and speed!,2025-06-24,Houston,75201,ad38c77dc3f62870f52b9a47e98d9ac4
+John Doe,Xiaomi 13 Pro,3.68,Android at its finest.,2025-06-05,San Diego,73301,7885612faf6f07ef29039754dff0d383
+Emily Johnson,iPhone 14,4.05,"Smooth performance, worth the price.",2025-07-19,San Diego,85001,bbec0fedbec9868fe49ffd1038829c11
+Michael Lee,Google Pixel 7,4.93,Love the display and performance.,2025-05-07,Chicago,19019,516448fcce147173840486faaf450443
+James Miller,iPhone 14,4.51,Absolutely love the design and speed!,2025-01-10,Houston,19019,d54acb99d660ad73801c921f34b68710
+Ava Rodriguez,Samsung Galaxy S23,4.49,"Good battery life, fast charging.",2025-07-06,New York,92101,fd889d5a7f92c7cfe95f641db34cb256
+Ava Rodriguez,Samsung Galaxy S23,4.87,"Good overall, but battery could be better.",2025-01-18,Charlotte,90001,e871fe3a5a955b3960ce56c9460dac20
+Lucas Walker,Xiaomi 13 Pro,4.93,Android at its finest.,2025-07-31,Columbus,60601,afa75659a15d4638b4d1ebd9c5f1c750
+Isabella Lewis,iPhone 14,4.63,Gets warm after long use.,2025-04-19,New York,10001,f36f3b225377b40a8aec9e0bfb116a69
+Olivia Garcia,Xiaomi 13 Pro,3.91,"Smooth performance, worth the price.",2025-01-07,New York,19019,0d3cfde0026c1503d2951d5a51592a9e
