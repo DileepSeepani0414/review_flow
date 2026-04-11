@@ -2,7 +2,7 @@ import pandas as pd
 import pyodbc
 
 #Load CSV
-file_path = r"C:\Dileep Seepani\Projects\Reviews_Project\Dataset From ChatGPT\Reviews.csv"
+file_path = r"C:\Dileep Seepani\Projects\Reviews_Project\1.Dataset From ChatGPT\reviews_dataset.csv"
 df = pd.read_csv(file_path)
 
 #Connect to SQL Server

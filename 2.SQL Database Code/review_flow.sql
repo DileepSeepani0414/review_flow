@@ -41,8 +41,10 @@ CREATE TABLE reviews(
 		date DATE,
 		city VARCHAR(50),
 		postal_code VARCHAR(10),
-		unique_hash VARCHAR(32) UNIQUE
+		unique_hash VARCHAR(64) UNIQUE
 		);
+
+		drop table reviews;
 
 ---INDEXES
 CREATE INDEX idx_product_name ON products(product_name);
@@ -101,6 +103,7 @@ BEGIN
 END;
 
 /*
+---Constraints for consistency in future development of Database tables
 ---REVIEWS TABLE
 CREATE TABLE reviews(
 		review_id INT IDENTITY(1,1) UNIQUE,
@@ -118,11 +121,3 @@ CREATE TABLE reviews(
 		CONSTRAINT fk_date FOREIGN KEY(date) REFERENCES date(full_date),
 		);
 */
-
-
-SELECT * FROM reviews;
-SELECT * FROM products;
-SELECT * FROM users;
-SELECT * FROM location;
-
-
